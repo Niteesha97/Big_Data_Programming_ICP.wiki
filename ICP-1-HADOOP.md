@@ -12,11 +12,12 @@ Given there are two dataset files and we need to do the following steps and also
 
 ## PROCEDURE
 * First we should download the first dataset  and load it into the hadoop hdfs from the local system using the command
-   hadoop fs -copyFromLocal '/home/cloudera/Downloads/shakespeare.txt' shakespear.txt
+   
+    ### hadoop fs -copyFromLocal '/home/cloudera/Downloads/shakespeare.txt' shakespear.txt
 * Now we have to append the second file to the shakespear.txt file by using this command
-    hadoop fs -appendToFile '/home/cloudera/Downloads/word_list.txt' shakespear.txt
+    ### hadoop fs -appendToFile '/home/cloudera/Downloads/word_list.txt' shakespear.txt
 * Now we can see the result file that is shakespear.txt file using the following command
-     hadoop fs -cat shakespear.txt
+     ### hadoop fs -cat shakespear.txt
 * we have enter all the command in the terminal of the cloudera as shown in the below screenshot
 
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-1/DOCUMENTATION/3.PNG)
