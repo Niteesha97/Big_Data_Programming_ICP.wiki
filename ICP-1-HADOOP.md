@@ -29,3 +29,6 @@ Given there are two dataset files and we need to do the following steps and also
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-1/DOCUMENTATION/5.PNG)
 
 Here the appended file is shown above which is the final result.
+
+## VIDEO LINK
+    ### https://www.youtube.com/watch?v=F_20Nnfd4LM&list=UUKgu6LuW7IEIxXO9rihOYMQ&index=4
