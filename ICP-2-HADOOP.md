@@ -17,7 +17,7 @@
 
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-2/DOCUMENTATION/pom%20file.PNG)
 
-## APPROACHE-1
+## APPROACH-1
 In this approach we have to count the frequency of the words given in the input file using the map reduce algorithm.
 
 ### CODE SNIPPET
