@@ -68,4 +68,15 @@ In this query we display the year, total number of medals won for the sport shoo
 
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-4/DOCUMENTATION/2-5.PNG)
 
+## BONUS
+In this we first divide the petrol table again into two tables and join the tables using the join operation and displays the output. Below are the commands and the result is as follows:
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-4/DOCUMENTATION/b1.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-4/DOCUMENTATION/b2.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-4/DOCUMENTATION/b3.PNG)
+
+## REFERENCES
+https://umkc.app.box.com/s/km8kahy3tza7dmz1g2mu3zqx2235p8m0
  
