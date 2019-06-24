@@ -32,3 +32,43 @@ In this we first start mysql and create a table and put data in it and using the
 
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/7.PNG)
 
+## APPROACH-2
+In this approach we do as the above one but the data is been tranferred between mysql and hive using import and export commands. Below you can find the screenshots.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part2.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part2-1.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part2-2.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part2-3.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part2-4.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part2-5.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part2-6.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part2-7.PNG)
+
+## APPROACH-3
+In this i have used the text file already present in the system that is shakespear.txt file. In this we load the data into mysql and then it is imported into hive. Below are the screenshots regarding the process.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part3.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part3-1.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part3-3.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part3-4.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part3-5.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part3-6.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part3-7.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/ICP-5/DOCUMENTATION/part3-8.PNG)
+
+
+
