@@ -253,5 +253,72 @@ Shows the publishes and concat the haircolor and height where haircolor should n
 
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q10.PNG)
 
+## APPROACH
+## SOLR
+
+* First A core is created and given name and the schema the xml file is edited as present in the fields present in the table. A collection is again created and  The following screenshot shows that:
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/solr1.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/solr2.PNG)
+
+* Then we need to  open the Solr and paste the heros data into the documents space and change the file into  CSV and the data is successful, A success message is displayed on the side.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/solr3.PNG)
+
+### QUERY-1
+Proximity search
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s1.PNG)
+
+### Query-2
+Shows the eyecolour is blue and race can contain human or blond
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s2.PNG)
+
+### QUERY-3
+AND and NOT operators used
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s3.PNG)
+
+### QUERY-4
+Displays the skincolor which is empty
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s4.PNG)
+
+### QUERY-5
+Shows which have the same height and weight
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s5.PNG)
+
+### QUERY-6
+Caret symbol is used by the boosting factoR and higher the boosting number and The most near retrieved rows are showed.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s6.PNG)
+
+### QUERY-7
+OR and NOT operators used
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s7.PNG)
+
+### QUERY-8
+list rows where range of height is given but not the the name 
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s8.PNG)
+
+### QUERY-9
+list range of weights
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s9.PNG)
+
+### QUERY-10
+Proximity of the publisher 
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SOLR/DOCUMENTATION/s10.PNG)
+
+## References
+* https://www.edureka.co/blog/hive-commands-with-examples
+
+
 
 
