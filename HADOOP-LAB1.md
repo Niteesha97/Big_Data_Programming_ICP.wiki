@@ -144,3 +144,54 @@ in this phases the reducing is done based upon the key,value pairs which are obt
 
 ## CONCLUSION
 
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/FACEBOOK/DOCUMENTATION/11.PNG)
+
+# PROBLEM 2
+## OBJECTIVE -
+To determine the average response time of the documents and frequencies of each term.
+
+## APPROACH
+In this the map class will determine all the similar keys and do the average operation and in reduce phase the sum operation is done and parameter count is guven which shows the count of iterations. for finding the average the sum is divided by total number of items given.
+
+procedure - 
+* map phase - in this phase the splitting is done by using ',' and keys are determined and the response time s also present.
+* reduce phase - the data is grouped here by taking previous key value pairs.
+* main class - concates the map and reduce phase.
+
+## SNIPPETS
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SUM/DOCUMENTATION/code1.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SUM/DOCUMENTATION/c2.PNG)
+
+## INPUT
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SUM/DOCUMENTATION/ip1.PNG)
+
+## OUTPUT
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SUM/DOCUMENTATION/op1.PNG)
+
+## POM.XML FILE
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/SUM/DOCUMENTATION/xml.PNG)
+
+# PROBLEM-3
+## OBJECTIVE
+Take any of the datasets given and write 10 queries in hive and solr both. we need to  write both complex and innovative queries. Use built-in functions in your queries and Complex queries are used for Solr queries.
+
+## TOOLS USED
+* Cloudera
+* Command line interface
+* Solr in cloudera
+* superhero dataset is used.
+
+## Dataset
+Super Heros Dataset https://www.kaggle.com/claudiodavi/superhero-set/data
+
+## APPROACH
+## HIVE
+
+### QUERY-1
+
+
