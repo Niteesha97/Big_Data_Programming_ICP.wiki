@@ -191,7 +191,67 @@ Super Heros Dataset https://www.kaggle.com/claudiodavi/superhero-set/data
 
 ## APPROACH
 ## HIVE
+* First we create the hive table which with tablename heros and the complex datatypes i used here are array and float. after creating table , load the dataset into the table and below the snippet which shows the command.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/1.PNG)
+
+* Then using describe command view the schema of the data.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/2.PNG)
 
 ### QUERY-1
+query which displays the names with their height sum and are grouped by name.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q1.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/o1.PNG)
+
+### QUERY-2
+In this query pattern matching is done.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q2.PNG)
+
+### QUERY-3
+query to show the max weight of the alignments given in the dadtaset and grouped by alignment.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q3.PNG)
+
+###QUERY-4
+To display the id and gender of the particular data given.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q4.PNG)
+
+###QUERY-5
+To show the count of the gender of female who have the a particular haircolor and is grouped by haircolor
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q5.PNG)
+
+### QUERY-6
+query selecting a substring from the name column where built in function is used.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q6.PNG)
+
+### QUERY-7
+Query which shows the distinct function whic is ued upon the name where it identifies all unique names.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q7-1.PNG)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q7.PNG)
+
+### QUERY-8
+query which displays the publishers which match the hair color black
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q8.PNG)
+
+###QUERY-9
+Query which shows the avg of the weight for the gender male and is grouped by gender.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q9.PNG)
+
+### QUERY-10
+Shows the publishes and concat the haircolor and height where haircolor should not remain empty from the hero table
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/HIVE/DOCUMENTATION/q10.PNG)
+
 
 
