@@ -76,3 +76,71 @@ the pairs are as follows:
 
      (E,D) - B,C,D
 
+* Shuffle phase - in this phase values are been grouped with their keys which is kept to input to redcing and is as follows:
+
+      (A,B) - (A,C,D,E) (B,C,D)
+      
+      (A,C) - (A,B,D,E) (B,C,D)
+
+      (A,D) - (A,B,C,E) (B,C,D)
+
+      (B,C) - (A,B,D,E) (A,C,D,E)
+
+      (B,D) - (A,B,C,E) (A,C,D,E)
+
+      (B,E) - (A,C,D,E) (B,C,D)
+
+      (C,D) - (A,B,C,E) (A,B,D,E)
+
+      (C,E) - (A,B,D,E) (B,C,D)
+
+      (D,E) - (A,B,C,E) (B,C,D)
+
+* Reducing phase - based on the above data the intersection is done.
+
+outputs are:
+
+      (A,B) - (C,D) this means that a and b have common friends as c and d
+      
+      (A,C) - (B,D)
+
+      (A,D) - (B,C)
+
+      (B,C) - (A,D,E)
+
+      (B,D) - (A,C,E)
+
+      (B,E) - (C,D)
+
+      (C,D) - (A,B,E)
+
+      (C,E) - (B,D)
+
+      (D,E) - (B,C)
+
+## CODE
+
+* MAP PHASE
+In this phase the splitting is done on user and friends list given in the input and also using  'tab' and here the keys 1 and 2 can be in the form of (1,2) or (2,1)
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/FACEBOOK/DOCUMENTATION/C1.PNG)
+
+* Reducing and main class 
+in this phases the reducing is done based upon the key,value pairs which are obtained above and in main class we concate the mapper and reducer classes.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/FACEBOOK/DOCUMENTATION/C2.PNG)
+
+* pom.xml file
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/FACEBOOK/DOCUMENTATION/xml.PNG)
+
+## INPUT
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/FACEBOOK/DOCUMENTATION/INPUT.PNG)
+
+## OUTPUT
+
+ ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/HADOOP%20MODULE/LAB1/FACEBOOK/DOCUMENTATION/OPTPUT.PNG)
+
+## CONCLUSION
+
