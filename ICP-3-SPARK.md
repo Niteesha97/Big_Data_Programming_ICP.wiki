@@ -33,6 +33,17 @@ In the above code you can see that first we download the dataset into our system
 
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP%203/DOCUMENTATION/GOUPOP.PNG)
 
+## DUPLICATE RECORDS
+## CODE SNIPPETS
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP%203/DOCUMENTATION/DISTINCT.PNG)
+
+In this code we are checking the duplicate records for the dataset. here we are selecting count and the column 3which is grouped by column 3 and the count should be greater than 1. Below is the output for the query.
+
+## OUTPUT
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP%203/DOCUMENTATION/DISTINCTOP.PNG)
+
 ## FETCHING 13TH ROW
 ## CODE SNIPPETS
 
