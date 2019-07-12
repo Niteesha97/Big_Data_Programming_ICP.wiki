@@ -32,7 +32,7 @@ In this code above it shows the log file generation in data streaming. In file c
 
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP%204/DOCUMENTATION/tcpcode.PNG)
 
-In the above code first we create the streaming context with 2 threads and batch interval of 5 and a dstream is created which connect to hostname and port number. First here the lines are divided into words then we count each word in each batch and we print them. Below you can see the output screenshot.
+In the above code first we create the streaming context with 2 threads and batch interval of 5 and a dstream is created which connect to hostname and port number. First here the lines are divided into words then we count each word in each batch and we print them. First we execute the tcp.py in pycharm while on the same side we need to open the command prompt and use netcat. for that first we need to install netcat. after installing while running the program we need to type the **nc -l -p port number** command then type some words. These words will be shown as the output in the execution part. Below you can see the outputs screenshot.
 
 ## OUTPUT
 
