@@ -36,6 +36,8 @@ In the above code first we create the streaming context with 2 threads and batch
 
 ## OUTPUT
 
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP%204/DOCUMENTATION/netcat.PNG)
+
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP%204/DOCUMENTATION/tcpop.PNG)
 
 ## REFERENCES
