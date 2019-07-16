@@ -75,3 +75,52 @@ In this code we are first creating the vertices from station dataset and edges f
 
 ![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/9%2C10.PNG)
 
+In this code we are getting the in and out degrees and we are ordering it by descending order and only displaying 5 values. Below is the output.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/OC9%2C10.PNG)
+
+## MOTIF FINDINGS
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/C11.PNG)
+
+In this code we are finding the motif as we are writing the pattern for the subgraph we haven taken as the product of a goes to product and vice versa. We are displaying the possibilities here. The output is shown below.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/OC11.PNG)
+
+# BONUS
+## VERTEX DEGREE
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/B1.PNG)
+
+In this code we are taking the column start station from station data and column name from the trip data and rename into id and we are performing the union function on them and bringing out the vertex degress and only displaying the first 5 of them. The output is shown below.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/OB1.PNG)
+
+## COMMON DESTINATION
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/B2.PNG)
+
+In this code we are selecting the destination and count of it from the trip data and grouping it by destination column and giving the limit as 3. The output is shown below.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/OB2.PNG)
+
+## HIGH IN DEGREE AND FEW OUT DEGREE
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/B3.PNG)
+
+In this code we are creating the in and out degree views and selecting the indegree, outdegree and id and joining them with inclusion of ids. Then creating the bonus4 view and selecting the id from bonus4 as ordering indegree as ascending and outdegree as descending and displaying them.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/OB3.PNG)
+
+## SAVE GRAPHS IN FILE
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/B4.PNG)
+
+In this the created graphs are savesd into the csv files on desktop.
+
+![](https://github.com/Niteesha97/Big_Data_Programming_ICP/blob/master/MODULE%202/ICP5/DOCUMENTATION/OB5.PNG)
+
+## REFERENCES 
+* https://docs.databricks.com/spark/latest/graph-analysis/graphframes/graph-analysis-tutorial.html
+* http://www.twesdai.com/2017/09/15/motif-analysis-using-apache-spark-graphframes/
+
